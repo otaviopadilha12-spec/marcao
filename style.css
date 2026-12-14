@@ -1,0 +1,11 @@
+body { font-family: system-ui, sans-serif; max-width: 900px; margin: 0 auto; padding: 16px; color: #222; background: #fafafa; }
+section { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+form { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+input, select, button { font: inherit; padding: 6px 10px; }
+button { cursor: pointer; }
+.rolagem { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 6px; border-bottom: 1px solid #eee; }
+td button { margin-right: 4px; }
+#mensagem { min-height: 1.4em; font-weight: 600; }
+#mensagem.erro { color: #b00020; }

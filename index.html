@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biblioteca</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Biblioteca</h1>
+  <p id="mensagem" role="status"></p>
+
+  <section>
+    <h2>Livros</h2>
+    <form id="form-livros">
+      <input name="titulo" placeholder="Título" required>
+      <input name="autor" placeholder="Autor" required>
+      <input name="ano" type="number" placeholder="Ano" required>
+      <button>Salvar</button>
+      <button type="reset">Limpar</button>
+    </form>
+    <div class="rolagem"><table id="tabela-livros"></table></div>
+  </section>
+
+  <section>
+    <h2>Leitores</h2>
+    <form id="form-leitores">
+      <input name="nome" placeholder="Nome" required>
+      <input name="email" type="email" placeholder="E-mail" required>
+      <button>Salvar</button>
+      <button type="reset">Limpar</button>
+    </form>
+    <div class="rolagem"><table id="tabela-leitores"></table></div>
+  </section>
+
+  <section>
+    <h2>Empréstimos</h2>
+    <form id="form-emprestimos">
+      <select name="livroId" required></select>
+      <select name="leitorId" required></select>
+      <label>Retirada <input name="dataEmprestimo" type="date" required></label>
+      <label>Devolução prevista <input name="dataDevolucaoPrevista" type="date" required></label>
+      <button>Salvar</button>
+      <button type="reset">Limpar</button>
+    </form>
+    <div class="rolagem"><table id="tabela-emprestimos"></table></div>
+  </section>
+
+  <script src="/script.js"></script>
+</body>
+</html>
